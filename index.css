@@ -1,0 +1,69 @@
+body {
+  position: relative;
+  background-color: black;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+#muyu {
+  background-image: url(muyu.jpg);
+  height: 210px;
+  width: 210px;
+}
+
+@keyframes muyuAnimate {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.muyuAnimate {
+  animation: muyuAnimate 0.3s;
+}
+
+#count {
+  margin: 20px;
+  font-size: 25px;
+  color: white;
+}
+
+#pluses {
+  position: relative;
+  height: 30px;
+  width: 40px;
+  right: -60px;
+}
+
+.plus {
+  position: absolute;
+  font-size: 20px;
+  color: white;
+  opacity: 0;
+  animation: plus 0.3s;
+}
+
+@keyframes plus {
+  0% {
+    opacity: 1;
+    bottom: -20px;
+  }
+  100% {
+    opacity: 0;
+    bottom: 10px;
+  }
+}
